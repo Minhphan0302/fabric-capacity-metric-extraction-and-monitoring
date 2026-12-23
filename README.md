@@ -32,7 +32,7 @@ synthetic data.
 
 ## Live Demo
 
-GitHub Pages deployment coming soon.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Dashboard-008272?style=for-the-badge)](https://minhphan0302.github.io/fabric-capacity-metric-extraction-and-monitoring/)
 
 ## Dashboard Preview
 
@@ -247,7 +247,7 @@ All analytical records are fictional and generated locally.
 | Frontend | React, Vite |
 | Visualization | Apache ECharts |
 | Interactive tables | TanStack Table |
-| Deployment | GitHub Pages (planned) |
+| Deployment | GitHub Pages |
 
 ## Repository Structure
 
