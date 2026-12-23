@@ -329,9 +329,8 @@ This repository is designed as a public portfolio demonstration.
 
 ## Author
 
-Minh Phan
+**Minh Phan**
 
 Data Engineering | Microsoft Fabric | Power BI | Data Analytics
-EOF'
 
-cat > README.md <<'EOF'
+[GitHub Profile](https://github.com/Minhphan0302)
