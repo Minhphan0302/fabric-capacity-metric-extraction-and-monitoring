@@ -1,0 +1,602 @@
+[
+  {
+    "TimepointUserKey": 1,
+    "User": "user001@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 2,
+    "User": "user002@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 3,
+    "User": "user003@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 4,
+    "User": "user004@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 5,
+    "User": "user005@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 6,
+    "User": "user006@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 7,
+    "User": "user007@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 8,
+    "User": "user008@example.invalid",
+    "IT User Group": "Platform",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 9,
+    "User": "user009@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 10,
+    "User": "user010@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 11,
+    "User": "user011@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 12,
+    "User": "user012@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 13,
+    "User": "user013@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 14,
+    "User": "user014@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 15,
+    "User": "user015@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 16,
+    "User": "user016@example.invalid",
+    "IT User Group": "Platform",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 17,
+    "User": "user017@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "External"
+  },
+  {
+    "TimepointUserKey": 18,
+    "User": "user018@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 19,
+    "User": "user019@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 20,
+    "User": "user020@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 21,
+    "User": "user021@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 22,
+    "User": "user022@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 23,
+    "User": "user023@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 24,
+    "User": "user024@example.invalid",
+    "IT User Group": "Platform",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 25,
+    "User": "user025@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 26,
+    "User": "user026@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 27,
+    "User": "user027@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 28,
+    "User": "user028@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 29,
+    "User": "user029@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 30,
+    "User": "user030@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 31,
+    "User": "user031@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 32,
+    "User": "user032@example.invalid",
+    "IT User Group": "Platform",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 33,
+    "User": "user033@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 34,
+    "User": "user034@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "External"
+  },
+  {
+    "TimepointUserKey": 35,
+    "User": "user035@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 36,
+    "User": "user036@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 37,
+    "User": "user037@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 38,
+    "User": "user038@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 39,
+    "User": "user039@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 40,
+    "User": "user040@example.invalid",
+    "IT User Group": "Platform",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 41,
+    "User": "user041@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 42,
+    "User": "user042@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 43,
+    "User": "user043@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 44,
+    "User": "user044@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 45,
+    "User": "user045@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 46,
+    "User": "user046@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 47,
+    "User": "user047@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 48,
+    "User": "user048@example.invalid",
+    "IT User Group": "Platform",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 49,
+    "User": "user049@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 50,
+    "User": "user050@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 51,
+    "User": "user051@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "External"
+  },
+  {
+    "TimepointUserKey": 52,
+    "User": "user052@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 53,
+    "User": "user053@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 54,
+    "User": "user054@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 55,
+    "User": "user055@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 56,
+    "User": "user056@example.invalid",
+    "IT User Group": "Platform",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 57,
+    "User": "user057@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 58,
+    "User": "user058@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 59,
+    "User": "user059@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 60,
+    "User": "user060@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 61,
+    "User": "user061@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 62,
+    "User": "user062@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 63,
+    "User": "user063@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 64,
+    "User": "user064@example.invalid",
+    "IT User Group": "Platform",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 65,
+    "User": "user065@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 66,
+    "User": "user066@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 67,
+    "User": "user067@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 68,
+    "User": "user068@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "External"
+  },
+  {
+    "TimepointUserKey": 69,
+    "User": "user069@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 70,
+    "User": "user070@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 71,
+    "User": "user071@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 72,
+    "User": "user072@example.invalid",
+    "IT User Group": "Platform",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 73,
+    "User": "user073@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 74,
+    "User": "user074@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 75,
+    "User": "user075@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 76,
+    "User": "user076@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 77,
+    "User": "user077@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 78,
+    "User": "user078@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 79,
+    "User": "user079@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 80,
+    "User": "user080@example.invalid",
+    "IT User Group": "Platform",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 81,
+    "User": "user081@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 82,
+    "User": "user082@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 83,
+    "User": "user083@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 84,
+    "User": "user084@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 85,
+    "User": "user085@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "External"
+  },
+  {
+    "TimepointUserKey": 86,
+    "User": "user086@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 87,
+    "User": "user087@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 88,
+    "User": "user088@example.invalid",
+    "IT User Group": "Platform",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 89,
+    "User": "user089@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 90,
+    "User": "user090@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 91,
+    "User": "user091@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 92,
+    "User": "user092@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 93,
+    "User": "user093@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 94,
+    "User": "user094@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 95,
+    "User": "user095@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 96,
+    "User": "user096@example.invalid",
+    "IT User Group": "Platform",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 97,
+    "User": "user097@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 98,
+    "User": "user098@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 99,
+    "User": "user099@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  },
+  {
+    "TimepointUserKey": 100,
+    "User": "user100@example.invalid",
+    "IT User Group": "Business",
+    "Is External User Display": "Internal"
+  }
+]

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+
+.env
+.env.*
+!.env.example
+
+private/
+.mcp.json
+.vscode/mcp.json
+
+*.pbix
+*.pbit
+*.log
+__pycache__/
+.ipynb_checkpoints/

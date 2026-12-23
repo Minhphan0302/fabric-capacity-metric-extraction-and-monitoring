@@ -1,0 +1,17 @@
+[
+  {
+    "Capacity Id": "CAP-01",
+    "Capacity name": "Capacity 1",
+    "SKU": "F2"
+  },
+  {
+    "Capacity Id": "CAP-02",
+    "Capacity name": "Capacity 2",
+    "SKU": "F8"
+  },
+  {
+    "Capacity Id": "CAP-03",
+    "Capacity name": "Capacity 3",
+    "SKU": "F16"
+  }
+]

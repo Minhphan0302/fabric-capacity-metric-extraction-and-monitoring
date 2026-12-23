@@ -1,0 +1,77 @@
+[
+  {
+    "Workspace Id": "WS-01",
+    "Workspace name": "Workspace 01",
+    "Capacity Id": "CAP-01"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "Workspace name": "Workspace 02",
+    "Capacity Id": "CAP-01"
+  },
+  {
+    "Workspace Id": "WS-03",
+    "Workspace name": "Workspace 03",
+    "Capacity Id": "CAP-01"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "Workspace name": "Workspace 04",
+    "Capacity Id": "CAP-01"
+  },
+  {
+    "Workspace Id": "WS-05",
+    "Workspace name": "Workspace 05",
+    "Capacity Id": "CAP-01"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "Workspace name": "Workspace 06",
+    "Capacity Id": "CAP-02"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "Workspace name": "Workspace 07",
+    "Capacity Id": "CAP-02"
+  },
+  {
+    "Workspace Id": "WS-08",
+    "Workspace name": "Workspace 08",
+    "Capacity Id": "CAP-02"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "Workspace name": "Workspace 09",
+    "Capacity Id": "CAP-02"
+  },
+  {
+    "Workspace Id": "WS-10",
+    "Workspace name": "Workspace 10",
+    "Capacity Id": "CAP-02"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "Workspace name": "Workspace 11",
+    "Capacity Id": "CAP-03"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "Workspace name": "Workspace 12",
+    "Capacity Id": "CAP-03"
+  },
+  {
+    "Workspace Id": "WS-13",
+    "Workspace name": "Workspace 13",
+    "Capacity Id": "CAP-03"
+  },
+  {
+    "Workspace Id": "WS-14",
+    "Workspace name": "Workspace 14",
+    "Capacity Id": "CAP-03"
+  },
+  {
+    "Workspace Id": "WS-15",
+    "Workspace name": "Workspace 15",
+    "Capacity Id": "CAP-03"
+  }
+]

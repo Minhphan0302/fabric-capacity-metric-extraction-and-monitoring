@@ -1,0 +1,1402 @@
+[
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user043@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user042@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user092@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user010@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user066@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user051@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user002@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user071@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user016@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user079@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user074@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user011@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user056@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user057@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user073@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user046@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user049@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user093@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user077@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user038@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user031@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user022@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user033@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user097@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user081@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user050@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user084@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-01",
+    "User Principal Name": "user027@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user088@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user034@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user009@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user048@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user060@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user064@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user075@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user045@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user099@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user053@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user086@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user013@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user037@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user024@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user040@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-02",
+    "User Principal Name": "user041@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-03",
+    "User Principal Name": "user019@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-03",
+    "User Principal Name": "user067@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-03",
+    "User Principal Name": "user062@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-03",
+    "User Principal Name": "user061@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-03",
+    "User Principal Name": "user008@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user035@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user100@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user047@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user003@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user052@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user017@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user039@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user059@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user069@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user023@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user063@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user025@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user006@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user007@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user068@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user083@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user020@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user080@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user044@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user091@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user021@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-04",
+    "User Principal Name": "user001@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-05",
+    "User Principal Name": "user096@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-05",
+    "User Principal Name": "user058@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-05",
+    "User Principal Name": "user094@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-05",
+    "User Principal Name": "user054@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-05",
+    "User Principal Name": "user090@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-05",
+    "User Principal Name": "user026@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-05",
+    "User Principal Name": "user072@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-05",
+    "User Principal Name": "user085@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-05",
+    "User Principal Name": "user078@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user065@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user030@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user028@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user089@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user098@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user005@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user055@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user076@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user012@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user070@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user087@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user014@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user018@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user029@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user032@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user036@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user095@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user004@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user015@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user082@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user043@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user042@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user092@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-06",
+    "User Principal Name": "user010@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user066@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user051@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user002@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user071@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user016@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user079@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user074@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user011@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user056@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user057@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user073@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user046@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-07",
+    "User Principal Name": "user049@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-08",
+    "User Principal Name": "user093@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-08",
+    "User Principal Name": "user077@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-08",
+    "User Principal Name": "user038@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-08",
+    "User Principal Name": "user031@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-08",
+    "User Principal Name": "user022@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-08",
+    "User Principal Name": "user033@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-08",
+    "User Principal Name": "user097@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user081@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user050@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user084@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user027@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user088@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user034@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user009@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user048@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user060@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user064@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user075@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user045@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user099@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user053@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user086@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user013@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user037@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-09",
+    "User Principal Name": "user024@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-10",
+    "User Principal Name": "user040@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-10",
+    "User Principal Name": "user041@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-10",
+    "User Principal Name": "user019@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-10",
+    "User Principal Name": "user067@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user062@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user061@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user008@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user035@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user100@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user047@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user003@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user052@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user017@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user039@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user059@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user069@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user023@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user063@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user025@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user006@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user007@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user068@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user083@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user020@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user080@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user044@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user091@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user021@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user001@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-11",
+    "User Principal Name": "user096@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user058@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user094@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user054@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user090@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user026@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user072@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user085@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user078@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user065@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user030@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user028@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user089@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user098@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-12",
+    "User Principal Name": "user005@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-13",
+    "User Principal Name": "user055@example.invalid",
+    "Principal Type": "User",
+    "Role": "Admin",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-13",
+    "User Principal Name": "user076@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-13",
+    "User Principal Name": "user012@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-13",
+    "User Principal Name": "user070@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-13",
+    "User Principal Name": "user087@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-13",
+    "User Principal Name": "user014@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-14",
+    "User Principal Name": "user018@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-14",
+    "User Principal Name": "user029@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-14",
+    "User Principal Name": "user032@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-14",
+    "User Principal Name": "user036@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-14",
+    "User Principal Name": "user095@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-15",
+    "User Principal Name": "user004@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-15",
+    "User Principal Name": "user015@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  },
+  {
+    "Workspace Id": "WS-15",
+    "User Principal Name": "user082@example.invalid",
+    "Principal Type": "User",
+    "Role": "Member",
+    "Source": "Direct"
+  }
+]

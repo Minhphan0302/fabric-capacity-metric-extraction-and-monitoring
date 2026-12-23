@@ -1,0 +1,402 @@
+[
+  {
+    "Item Id": "ITEM-001",
+    "Item name": "Dataset 001",
+    "Item kind": "Dataset",
+    "Workspace Id": "WS-01",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/001"
+  },
+  {
+    "Item Id": "ITEM-002",
+    "Item name": "Lakehouse 002",
+    "Item kind": "Lakehouse",
+    "Workspace Id": "WS-01",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/002"
+  },
+  {
+    "Item Id": "ITEM-003",
+    "Item name": "Warehouse 003",
+    "Item kind": "Warehouse",
+    "Workspace Id": "WS-01",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/003"
+  },
+  {
+    "Item Id": "ITEM-004",
+    "Item name": "Notebook 004",
+    "Item kind": "Notebook",
+    "Workspace Id": "WS-01",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/004"
+  },
+  {
+    "Item Id": "ITEM-005",
+    "Item name": "Report 005",
+    "Item kind": "Report",
+    "Workspace Id": "WS-01",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/005"
+  },
+  {
+    "Item Id": "ITEM-006",
+    "Item name": "Pipeline 006",
+    "Item kind": "Pipeline",
+    "Workspace Id": "WS-01",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/006"
+  },
+  {
+    "Item Id": "ITEM-007",
+    "Item name": "Dataset 007",
+    "Item kind": "Dataset",
+    "Workspace Id": "WS-02",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/007"
+  },
+  {
+    "Item Id": "ITEM-008",
+    "Item name": "Lakehouse 008",
+    "Item kind": "Lakehouse",
+    "Workspace Id": "WS-02",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/008"
+  },
+  {
+    "Item Id": "ITEM-009",
+    "Item name": "Warehouse 009",
+    "Item kind": "Warehouse",
+    "Workspace Id": "WS-02",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/009"
+  },
+  {
+    "Item Id": "ITEM-010",
+    "Item name": "Notebook 010",
+    "Item kind": "Notebook",
+    "Workspace Id": "WS-02",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/010"
+  },
+  {
+    "Item Id": "ITEM-011",
+    "Item name": "Report 011",
+    "Item kind": "Report",
+    "Workspace Id": "WS-02",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/011"
+  },
+  {
+    "Item Id": "ITEM-012",
+    "Item name": "Pipeline 012",
+    "Item kind": "Pipeline",
+    "Workspace Id": "WS-02",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/012"
+  },
+  {
+    "Item Id": "ITEM-013",
+    "Item name": "Dataset 013",
+    "Item kind": "Dataset",
+    "Workspace Id": "WS-03",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/013"
+  },
+  {
+    "Item Id": "ITEM-014",
+    "Item name": "Lakehouse 014",
+    "Item kind": "Lakehouse",
+    "Workspace Id": "WS-03",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/014"
+  },
+  {
+    "Item Id": "ITEM-015",
+    "Item name": "Warehouse 015",
+    "Item kind": "Warehouse",
+    "Workspace Id": "WS-03",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/015"
+  },
+  {
+    "Item Id": "ITEM-016",
+    "Item name": "Notebook 016",
+    "Item kind": "Notebook",
+    "Workspace Id": "WS-03",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/016"
+  },
+  {
+    "Item Id": "ITEM-017",
+    "Item name": "Report 017",
+    "Item kind": "Report",
+    "Workspace Id": "WS-03",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/017"
+  },
+  {
+    "Item Id": "ITEM-018",
+    "Item name": "Pipeline 018",
+    "Item kind": "Pipeline",
+    "Workspace Id": "WS-04",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/018"
+  },
+  {
+    "Item Id": "ITEM-019",
+    "Item name": "Dataset 019",
+    "Item kind": "Dataset",
+    "Workspace Id": "WS-04",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/019"
+  },
+  {
+    "Item Id": "ITEM-020",
+    "Item name": "Lakehouse 020",
+    "Item kind": "Lakehouse",
+    "Workspace Id": "WS-04",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/020"
+  },
+  {
+    "Item Id": "ITEM-021",
+    "Item name": "Warehouse 021",
+    "Item kind": "Warehouse",
+    "Workspace Id": "WS-04",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/021"
+  },
+  {
+    "Item Id": "ITEM-022",
+    "Item name": "Notebook 022",
+    "Item kind": "Notebook",
+    "Workspace Id": "WS-05",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/022"
+  },
+  {
+    "Item Id": "ITEM-023",
+    "Item name": "Report 023",
+    "Item kind": "Report",
+    "Workspace Id": "WS-05",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/023"
+  },
+  {
+    "Item Id": "ITEM-024",
+    "Item name": "Pipeline 024",
+    "Item kind": "Pipeline",
+    "Workspace Id": "WS-05",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/024"
+  },
+  {
+    "Item Id": "ITEM-025",
+    "Item name": "Dataset 025",
+    "Item kind": "Dataset",
+    "Workspace Id": "WS-05",
+    "Capacity Id": "CAP-01",
+    "Item URL": "https://example.invalid/items/025"
+  },
+  {
+    "Item Id": "ITEM-026",
+    "Item name": "Lakehouse 026",
+    "Item kind": "Lakehouse",
+    "Workspace Id": "WS-06",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/026"
+  },
+  {
+    "Item Id": "ITEM-027",
+    "Item name": "Warehouse 027",
+    "Item kind": "Warehouse",
+    "Workspace Id": "WS-06",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/027"
+  },
+  {
+    "Item Id": "ITEM-028",
+    "Item name": "Notebook 028",
+    "Item kind": "Notebook",
+    "Workspace Id": "WS-06",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/028"
+  },
+  {
+    "Item Id": "ITEM-029",
+    "Item name": "Report 029",
+    "Item kind": "Report",
+    "Workspace Id": "WS-07",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/029"
+  },
+  {
+    "Item Id": "ITEM-030",
+    "Item name": "Pipeline 030",
+    "Item kind": "Pipeline",
+    "Workspace Id": "WS-07",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/030"
+  },
+  {
+    "Item Id": "ITEM-031",
+    "Item name": "Dataset 031",
+    "Item kind": "Dataset",
+    "Workspace Id": "WS-07",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/031"
+  },
+  {
+    "Item Id": "ITEM-032",
+    "Item name": "Lakehouse 032",
+    "Item kind": "Lakehouse",
+    "Workspace Id": "WS-08",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/032"
+  },
+  {
+    "Item Id": "ITEM-033",
+    "Item name": "Warehouse 033",
+    "Item kind": "Warehouse",
+    "Workspace Id": "WS-08",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/033"
+  },
+  {
+    "Item Id": "ITEM-034",
+    "Item name": "Notebook 034",
+    "Item kind": "Notebook",
+    "Workspace Id": "WS-08",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/034"
+  },
+  {
+    "Item Id": "ITEM-035",
+    "Item name": "Report 035",
+    "Item kind": "Report",
+    "Workspace Id": "WS-09",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/035"
+  },
+  {
+    "Item Id": "ITEM-036",
+    "Item name": "Pipeline 036",
+    "Item kind": "Pipeline",
+    "Workspace Id": "WS-09",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/036"
+  },
+  {
+    "Item Id": "ITEM-037",
+    "Item name": "Dataset 037",
+    "Item kind": "Dataset",
+    "Workspace Id": "WS-09",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/037"
+  },
+  {
+    "Item Id": "ITEM-038",
+    "Item name": "Lakehouse 038",
+    "Item kind": "Lakehouse",
+    "Workspace Id": "WS-10",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/038"
+  },
+  {
+    "Item Id": "ITEM-039",
+    "Item name": "Warehouse 039",
+    "Item kind": "Warehouse",
+    "Workspace Id": "WS-10",
+    "Capacity Id": "CAP-02",
+    "Item URL": "https://example.invalid/items/039"
+  },
+  {
+    "Item Id": "ITEM-040",
+    "Item name": "Notebook 040",
+    "Item kind": "Notebook",
+    "Workspace Id": "WS-11",
+    "Capacity Id": "CAP-03",
+    "Item URL": "https://example.invalid/items/040"
+  },
+  {
+    "Item Id": "ITEM-041",
+    "Item name": "Report 041",
+    "Item kind": "Report",
+    "Workspace Id": "WS-11",
+    "Capacity Id": "CAP-03",
+    "Item URL": "https://example.invalid/items/041"
+  },
+  {
+    "Item Id": "ITEM-042",
+    "Item name": "Pipeline 042",
+    "Item kind": "Pipeline",
+    "Workspace Id": "WS-12",
+    "Capacity Id": "CAP-03",
+    "Item URL": "https://example.invalid/items/042"
+  },
+  {
+    "Item Id": "ITEM-043",
+    "Item name": "Dataset 043",
+    "Item kind": "Dataset",
+    "Workspace Id": "WS-12",
+    "Capacity Id": "CAP-03",
+    "Item URL": "https://example.invalid/items/043"
+  },
+  {
+    "Item Id": "ITEM-044",
+    "Item name": "Lakehouse 044",
+    "Item kind": "Lakehouse",
+    "Workspace Id": "WS-13",
+    "Capacity Id": "CAP-03",
+    "Item URL": "https://example.invalid/items/044"
+  },
+  {
+    "Item Id": "ITEM-045",
+    "Item name": "Warehouse 045",
+    "Item kind": "Warehouse",
+    "Workspace Id": "WS-13",
+    "Capacity Id": "CAP-03",
+    "Item URL": "https://example.invalid/items/045"
+  },
+  {
+    "Item Id": "ITEM-046",
+    "Item name": "Notebook 046",
+    "Item kind": "Notebook",
+    "Workspace Id": "WS-14",
+    "Capacity Id": "CAP-03",
+    "Item URL": "https://example.invalid/items/046"
+  },
+  {
+    "Item Id": "ITEM-047",
+    "Item name": "Report 047",
+    "Item kind": "Report",
+    "Workspace Id": "WS-14",
+    "Capacity Id": "CAP-03",
+    "Item URL": "https://example.invalid/items/047"
+  },
+  {
+    "Item Id": "ITEM-048",
+    "Item name": "Pipeline 048",
+    "Item kind": "Pipeline",
+    "Workspace Id": "WS-15",
+    "Capacity Id": "CAP-03",
+    "Item URL": "https://example.invalid/items/048"
+  },
+  {
+    "Item Id": "ITEM-049",
+    "Item name": "Dataset 049",
+    "Item kind": "Dataset",
+    "Workspace Id": "WS-15",
+    "Capacity Id": "CAP-03",
+    "Item URL": "https://example.invalid/items/049"
+  },
+  {
+    "Item Id": "ITEM-050",
+    "Item name": "Lakehouse 050",
+    "Item kind": "Lakehouse",
+    "Workspace Id": "WS-15",
+    "Capacity Id": "CAP-03",
+    "Item URL": "https://example.invalid/items/050"
+  }
+]
