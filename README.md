@@ -63,40 +63,55 @@ measure calculations.
 ## System Architecture
 
 ```mermaid
-flowchart TD
-    subgraph FABRIC["Microsoft Fabric - Reference Architecture"]
-        A["Capacity Metrics Semantic Model"]
-        B["Python / DAX / XMLA Extraction"]
-        C["Raw Query Results"]
-        D["Normalization and Schema Validation"]
-        E["OneLake Parquet Landing"]
-        F["Warehouse Staging"]
-        G["Warehouse Detail Tables"]
-        H["SQL Transformations and Views"]
-        I["Power BI Semantic Model"]
+graph TD
+    subgraph FABRIC [Microsoft Fabric Reference Architecture]
+        A[Capacity Metrics Semantic Model]
+        B[Python DAX XMLA Extraction]
+        C[Raw Query Results]
+        D[Normalization and Schema Validation]
+        E[OneLake Parquet Landing]
+        F[Warehouse Staging]
+        G[Warehouse Detail Tables]
+        H[SQL Transformations and Views]
+        I[Power BI Semantic Model]
+        J[Tracking Retry and Watermark]
 
-        A --> B --> C --> D --> E
-        E --> F --> G
+        A --> B
+        B --> C
+        C --> D
+        D --> E
+        E --> F
+        F --> G
         E -->|Validated fresh backfill| G
-        G --> H --> I
-
-        J["Tracking, Retry and Watermark"]
+        G --> H
+        H --> I
         J -.-> B
         G -.-> J
     end
 
-    subgraph DEMO["Public Analytics Demonstration"]
-        K["Python Synthetic Data Generator"]
-        L["Synthetic Fact and Dimension Data"]
-        M["Relationship-aware Filter Engine"]
-        N["TypeScript Measure Engine"]
-        O["React Analytics Dashboard"]
+    subgraph DEMO [Public Analytics Demonstration]
+        K[Python Synthetic Data Generator]
+        L[Synthetic Fact and Dimension Data]
+        M[Relationship-aware Filter Engine]
+        N[TypeScript Measure Engine]
+        O[React Analytics Dashboard]
 
-        K --> L --> M --> N --> O
+        K --> L
+        L --> M
+        M --> N
+        N --> O
     end
 
     H -.->|Schema reference| L
     I -.->|Measure logic reference| N
+
+    classDef fabric fill:#075985,stroke:#38bdf8,color:#fff
+    classDef demo fill:#065f46,stroke:#34d399,color:#fff
+    classDef control fill:#92400e,stroke:#fbbf24,color:#fff
+
+    class A,B,C,D,E,F,G,H,I fabric
+    class K,L,M,N,O demo
+    class J control
 ```
 
 The public demonstration is independent of the original Fabric
