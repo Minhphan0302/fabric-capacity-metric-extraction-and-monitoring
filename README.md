@@ -1,9 +1,8 @@
 # Microsoft Fabric Capacity Monitoring
 
-An end-to-end data engineering and analytics portfolio based on
-Microsoft Fabric capacity monitoring, featuring incremental extraction,
-resilient Warehouse loading, semantic modeling, and an interactive
-React analytics dashboard.
+**Microsoft Fabric & Power BI | Data Engineering and Operational Analytics Case Study**
+
+An end-to-end data engineering and analytics portfolio based on Microsoft Fabric capacity monitoring, featuring incremental extraction, resilient Warehouse loading, semantic modeling, and an interactive React analytics dashboard.
 
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft-Fabric-117865)
 ![Python](https://img.shields.io/badge/Python-Data_Engineering-3776AB)
@@ -11,16 +10,16 @@ React analytics dashboard.
 ![DAX](https://img.shields.io/badge/DAX-Analytics-F2C811)
 ![React](https://img.shields.io/badge/React-Frontend-61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Analytics_Engine-3178C6)
+![Data](https://img.shields.io/badge/Data-Synthetic-0D9488)
+![Validation](https://img.shields.io/badge/Validation-99_Passed-238636)
+
+**5,000 Synthetic Operation Records · 15 Workspaces · 100 Users · 99 Measure Validation Checks**
 
 ## Project Overview
 
-This project addresses the challenge of monitoring Microsoft Fabric
-capacity utilization, workload consumption, workspace adoption,
-and user activity across an enterprise analytics environment.
+This project addresses the challenge of monitoring Microsoft Fabric capacity utilization, workload consumption, workspace adoption, and user activity across an enterprise analytics environment.
 
-It documents the original Fabric data engineering architecture and
-provides a standalone, interactive analytics demonstration using
-synthetic data.
+It documents the original Fabric data engineering architecture and provides a standalone, interactive analytics demonstration using synthetic data.
 
 ### Key Objectives
 
@@ -34,22 +33,53 @@ synthetic data.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-View_Dashboard-008272?style=for-the-badge)](https://minhphan0302.github.io/fabric-capacity-metric-extraction-and-monitoring/)
 
-## Dashboard Preview
+## ✨ Key Features
 
-### Home
+| Capability | Description |
+| --- | --- |
+| 📥 Incremental Extraction | DAX/XMLA extraction with timepoint tracking and historical backfill |
+| 🗄️ Resilient Warehouse Loading | Typed Parquet, staging, transactional replacement and safe replay |
+| 🔗 Semantic Modeling | Star-schema-inspired design and normalized operation records |
+| 📊 Capacity Analytics | Capacity utilization, workload consumption and period comparisons |
+| 👥 Adoption Analytics | Workspace, item and user activity analysis |
+| 🧪 Measure Validation | Independent reference calculations across synthetic filter contexts |
 
-![Dashboard Home](docs/assets/dashboard-home.png)
+## 📌 Project at a Glance
 
-### Workspace Adoption
+| Entity | Records |
+| --- | ---: |
+| Capacities | 3 |
+| Workspaces | 15 |
+| Items | 50 |
+| Users | 100 |
+| Operation records | 5,000 |
+| Calendar days | 28 |
 
-![Workspace Adoption](docs/assets/workspace-adoption.png)
+All analytical records are fictional and generated locally.
 
-### User Adoption
+## 📸 Dashboard Preview
 
-![User Adoption](docs/assets/user-adoption.png)
+### 01. Home
 
+Monitoring overview and report navigation.
 
-The application contains three report pages:
+[![Dashboard Home](docs/assets/dashboard-home.png)](docs/assets/dashboard-home.png)
+
+### 02. Workspace Adoption
+
+Capacity utilization, workspace consumption, workload analysis and operation details.
+
+[![Workspace Adoption](docs/assets/workspace-adoption.png)](docs/assets/workspace-adoption.png)
+
+### 03. User Adoption
+
+Active users, activity trends, workspace and item rankings, scatter analysis and activity heatmaps.
+
+[![User Adoption](docs/assets/user-adoption.png)](docs/assets/user-adoption.png)
+
+## 🌐 Interactive Demo
+
+[Launch the interactive dashboard](https://minhphan0302.github.io/fabric-capacity-metric-extraction-and-monitoring/)
 
 | Page | Description |
 | --- | --- |
@@ -57,10 +87,33 @@ The application contains three report pages:
 | Workspace Adoption | Capacity utilization, workspace consumption, workload analysis, and operation details |
 | User Adoption | Active users, activity trends, workspace and item rankings, scatter analysis, and activity heatmaps |
 
-The dashboard supports interactive filtering and relationship-aware
-measure calculations.
+The dashboard supports interactive filtering and relationship-aware measure calculations.
 
-## System Architecture
+### Suggested Walkthrough
+
+1. Start at Home and navigate to Workspace Adoption.
+2. Explore capacity consumption and workload trends using the available filters.
+3. Open User Adoption to examine activity trends and entity rankings.
+4. Change filter selections to explore relationship-aware calculations.
+
+### Run Locally
+
+Prerequisites: Python 3, Node.js, and npm.
+
+```bash
+python3 scripts/generate_data.py
+cd frontend
+npm install
+npm run dev
+```
+
+Create a production build from the frontend directory:
+
+```bash
+npm run build
+```
+
+## 🏗️ Solution Architecture
 
 ```mermaid
 graph TD
@@ -114,13 +167,11 @@ graph TD
     class J control
 ```
 
-The public demonstration is independent of the original Fabric
-environment. No production data is transferred into the application.
+The public demonstration is independent of the original Fabric environment. No production data is transferred into the application.
 
-Detailed architecture:
-[Fabric Extraction and Data Engineering](docs/architecture/fabric-etl.md)
+Detailed architecture: [Fabric Extraction and Data Engineering](docs/architecture/fabric-etl.md).
 
-## Data Engineering
+## 📥 Data Engineering
 
 ### Extraction
 
@@ -148,9 +199,7 @@ The standard loading strategy uses Warehouse staging:
 4. Replace matching target records transactionally.
 5. Record successful load completion.
 
-Eligible fresh backfill files can use a direct COPY optimization.
-Overlapping data or recoverable uncertain commits fall back to
-staging-based replacement.
+Eligible fresh backfill files can use a direct COPY optimization. Overlapping data or recoverable uncertain commits fall back to staging-based replacement.
 
 ### Reliability and Recovery
 
@@ -163,22 +212,11 @@ staging-based replacement.
 | Idempotent loading | Support safe replay |
 | Completion gating | Prevent premature watermark advancement |
 
-Both operation streams must be fully loaded before advancing
-the daily backfill watermark.
+Both operation streams must be fully loaded before advancing the daily backfill watermark.
 
-Sanitized reference examples:
+## 🔗 Data Modeling
 
-- [Extraction and recovery](etl/extraction.py)
-- [Incremental loading](etl/incremental_load.py)
-- [Warehouse transformations](sql/warehouse_transformations.sql)
-
-These examples illustrate selected engineering patterns.
-They are not standalone production deployment scripts.
-
-## Data Modeling
-
-The analytical model follows a star-schema-inspired design based
-on the original reporting lineage.
+The analytical model follows a star-schema-inspired design based on the original reporting lineage.
 
 Core entities include:
 
@@ -191,16 +229,13 @@ Core entities include:
 - Workspace membership
 - Date-window parameters and bridge
 
-Interactive and Background operation records are combined using
-SQL UNION ALL, with normalized user identity mapping and derived
-analytical attributes.
+Interactive and Background operation records are combined using SQL UNION ALL, with normalized user identity mapping and derived analytical attributes.
 
 See [Star Schema Documentation](docs/model/star-schema.md).
 
-## Analytics Engine
+## 📊 Analytics Engine
 
-The frontend implements analytical calculations in TypeScript
-based on the original DAX measure logic.
+The frontend implements analytical calculations in TypeScript based on the original DAX measure logic.
 
 Features include:
 
@@ -211,66 +246,28 @@ Features include:
 - Workspace and user adoption analysis
 - Interactive charts and detail tables
 
-Metrics are calculated from synthetic records rather than
-hardcoded dashboard values.
+Metrics are calculated from synthetic records rather than hardcoded dashboard values.
 
-## Validation
+## 📚 Technical Documentation
 
-The implemented measure validation suite compares TypeScript
-calculations against independent reference calculations across
-multiple synthetic filter contexts.
-
-| Validation | Result |
+| Resource | Description |
 | --- | --- |
-| Measures per context | 11 |
-| Filter contexts | 9 |
-| Passed | 99 |
-| Failed | 0 |
+| [Fabric Extraction and Data Engineering](docs/architecture/fabric-etl.md) | Reference ETL architecture |
+| [Star Schema Documentation](docs/model/star-schema.md) | Analytical model design |
+| [Extraction and recovery](etl/extraction.py) | Sanitized extraction patterns |
+| [Incremental loading](etl/incremental_load.py) | Sanitized loading patterns |
+| [Warehouse transformations](sql/warehouse_transformations.sql) | Sanitized SQL examples |
 
-This validates the implemented test cases, not complete equivalence
-with the production DAX engine.
+These examples illustrate selected engineering patterns. They are not standalone production deployment scripts.
 
-Run the validation suite:
-
-```bash
-node scripts/validate_measures.mjs
-```
-
-## Synthetic Dataset
-
-| Entity | Records |
-| --- | ---: |
-| Capacities | 3 |
-| Workspaces | 15 |
-| Items | 50 |
-| Users | 100 |
-| Operation records | 5,000 |
-| Calendar days | 28 |
-
-All analytical records are fictional and generated locally.
-
-## Technology Stack
-
-| Layer | Technologies |
-| --- | --- |
-| Source and orchestration | Microsoft Fabric, Fabric Pipelines |
-| Extraction | Python, DAX, XMLA |
-| Storage | OneLake, Parquet |
-| Data Warehouse | Fabric Warehouse, T-SQL |
-| Semantic modeling | Power BI, DAX |
-| Analytics engine | TypeScript |
-| Frontend | React, Vite |
-| Visualization | Apache ECharts |
-| Interactive tables | TanStack Table |
-| Deployment | GitHub Pages |
-
-## Repository Structure
+### Repository Structure
 
 ```text
 .
 ├── data/
 │   └── synthetic/
 ├── docs/
+│   ├── assets/
 │   ├── architecture/
 │   │   └── fabric-etl.md
 │   └── model/
@@ -292,45 +289,56 @@ All analytical records are fictional and generated locally.
 └── README.md
 ```
 
-## Getting Started
+## 🧪 Testing & Validation
 
-Prerequisites: Python 3, Node.js, and npm.
+The implemented measure validation suite compares TypeScript calculations against independent reference calculations across multiple synthetic filter contexts.
 
-Generate synthetic data:
+| Validation | Result |
+| --- | --- |
+| Measures per context | 11 |
+| Filter contexts | 9 |
+| Passed | 99 |
+| Failed | 0 |
 
-```bash
-python3 scripts/generate_data.py
-```
+This validates the implemented test cases, not complete equivalence with the production DAX engine.
 
-Install frontend dependencies and start the application:
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Create a production build:
+Run the validation suite from the repository root:
 
 ```bash
-npm run build
+node scripts/validate_measures.mjs
 ```
 
-## Data Privacy and Scope
+## 🛠️ Technology Stack
+
+| Layer | Technologies |
+| --- | --- |
+| Source and orchestration | Microsoft Fabric, Fabric Pipelines |
+| Extraction | Python, DAX, XMLA |
+| Storage | OneLake, Parquet |
+| Data Warehouse | Fabric Warehouse, T-SQL |
+| Semantic modeling | Power BI, DAX |
+| Analytics engine | TypeScript |
+| Frontend | React, Vite |
+| Visualization | Apache ECharts |
+| Interactive tables | TanStack Table |
+| Deployment | GitHub Pages |
+
+## 🛡️ Data Privacy & Limitations
 
 This repository is designed as a public portfolio demonstration.
 
 - All public analytical data is synthetic.
 - Production identifiers and credentials are excluded.
-- Original notebooks, semantic model exports, and internal reports
-  are not included in the public implementation.
+- Original notebooks, semantic model exports, and internal reports are not included in the public implementation.
 - ETL and SQL examples are simplified, sanitized references.
 - The public dashboard does not require a live Fabric connection.
 
-## Author
+## 👨‍💻 Author
 
 **Minh Phan**
 
-Data Engineering | Microsoft Fabric | Power BI | Data Analytics
+Business Intelligence · Data Analytics · Data Engineering · Data Modeling · Operational Analytics
+
+Microsoft Fabric · Power BI · SQL · Python · DAX · TypeScript · React
 
 [GitHub Profile](https://github.com/Minhphan0302)
